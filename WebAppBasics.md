@@ -14,7 +14,7 @@ The ability to find vulnerabilities specifically in web applications. A fundamen
 
 # Official Bodies
 
-*[OWASP]OWASP - Open Web Application Security Project - Home of the industry standard [OWASP Top 10](https://owasp.org/www-project-top-ten/) list and projects such as [Juice Shop](https://owasp.org/www-project-juice-shop/), [ZAP](https://owasp.org/www-project-zap/) and [WebGoat](https://owasp.org/www-project-webgoat/)
+*[OWASP](https://owasp.org/) - Open Web Application Security Project - Home of the industry standard [OWASP Top 10](https://owasp.org/www-project-top-ten/) list and projects such as [Juice Shop](https://owasp.org/www-project-juice-shop/), [ZAP](https://owasp.org/www-project-zap/) and [WebGoat](https://owasp.org/www-project-webgoat/)
 
 # Courses & Qualifications
 
