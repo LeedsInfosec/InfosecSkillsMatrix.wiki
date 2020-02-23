@@ -4,7 +4,12 @@ The ability to find vulnerabilities specifically in web applications. A fundamen
 
 # General Websites
 
-[Example Website](http://www.example.com) - Summary
+## Training & Theory
+
+## Practical Tests & Experience
+
+Vulnerable images, CTF & Bug Bounties are great ways of gaining real world experience of testing web applications for vulnerabilities.
+
 
 # Videos
 
