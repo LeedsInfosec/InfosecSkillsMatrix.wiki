@@ -6,7 +6,7 @@
 # General Websites
 
 * [Wikipedia](https://en.wikipedia.org/wiki/Locksport) - Summary of topic, but with the emphasis on "sport" rather than as part of a job roll.
-* [Bosnian Bills LockLab)(http://locklab.com/locklab-university/welcome-to-lock-picking/) - Great website from the acclaimed video maker with a great free "University" course to guide you all the way from beginner.
+* [Bosnian Bills LockLab](http://locklab.com/locklab-university/welcome-to-lock-picking/) - Great website from the acclaimed video maker with a great free "University" course to guide you all the way from beginner.
 
 # Videos
 
