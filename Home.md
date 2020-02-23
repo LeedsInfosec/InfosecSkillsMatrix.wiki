@@ -10,7 +10,7 @@ Community collaboration on this wiki is strongly encouraged! Want to add a new p
 
 Skills
 
-* [Reporting skills]
+* [Reportingskills]
 * (Summary technical knowledge)
 * (Presentation Skills)	
 * (Security-to-Business Integration)	
