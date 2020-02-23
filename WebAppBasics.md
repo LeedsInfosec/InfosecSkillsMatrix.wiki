@@ -4,7 +4,7 @@ The ability to find vulnerabilities specifically in web applications. A fundamen
 
 # General Websites
 
-## Training & Theor
+## Training & Theory
 
 ## Practical Tests & Experience
 
