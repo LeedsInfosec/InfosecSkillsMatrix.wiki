@@ -4,12 +4,23 @@ The ability to find vulnerabilities specifically in web applications. A fundamen
 
 # General Websites
 
-## Training & Theory
+## Training & Theor
 
 ## Practical Tests & Experience
 
 Vulnerable images, CTF & Bug Bounties are great ways of gaining real world experience of testing web applications for vulnerabilities.
 
+### Simulated
+
+* VulnHub
+* Hack The Box
+* PentestIT.ru
+* PentesterLabs
+
+### Real (Bug Bounties)
+
+* HackerOne
+* BugCrowd
 
 # Videos
 
